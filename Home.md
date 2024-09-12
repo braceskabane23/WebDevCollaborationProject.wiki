@@ -6,7 +6,7 @@ Proyek ini adalah sebuah situs web satu halaman yang dibuat untuk kolaborasi tim
 2. Buka file index.html di browser web yang sering Anda gunakan.
 
 ## Instruksi Penggunaan
-* Navigasi: Gunakan menu navigasi di bagian header untuk mengakses berbagai bagian situs:
+Gunakan menu navigasi di bagian header untuk mengakses berbagai bagian situs:
 * Home: Bagian utama situs dengan konten pengantar.
 * About: Informasi mengenai tim pengembangan.
 * Contact: Formulir untuk menghubungi tim. Semua field dalam formulir harus diisi sebelum mengirimkan pesan.
